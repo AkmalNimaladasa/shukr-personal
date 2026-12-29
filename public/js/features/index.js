@@ -1,0 +1,35 @@
+// Feature plug-ins (client). Each module in this folder exports { routes: [[regex, (m,q)=>view, sectionKey?]] }.
+// Add a module: import it below and add it to MODS.
+import * as newToIslam from './new-to-islam.js';
+import * as worshipPlus from './worship-plus.js';
+import * as socialPlus2 from './social-plus2.js';
+import * as muslimTools from './muslim-tools.js';
+import * as knowledgePlus from './knowledge-plus.js';
+import * as barakahWealth from './barakah-wealth.js';
+import * as engage from './engage.js';
+import * as nasheeds from './nasheeds.js';
+import * as study from './study.js';
+import * as learnArabic from './learn-arabic.js';
+import * as quests from './quests.js';
+import * as momentum from './momentum.js';
+import * as lifeplan from './lifeplan.js';
+import * as reports from './reports.js';
+import * as marketPro from './market-pro.js';
+import * as freelancePro from './freelance-pro.js';
+import * as jobsPro from './jobs-pro.js';
+import * as halalPro from './halal-pro.js';
+import * as budgetPro from './budget-pro.js';
+import * as insightsPro from './insights-pro.js';
+import * as premiumPro from './premium-pro.js';
+import * as ummahConnect from './ummah-connect.js';
+import * as createPlus from './create-plus.js';
+import * as connectors from './connectors.js';
+import * as tahajjud from './tahajjud.js';
+import * as courses from './courses.js';
+import * as sadaqah from './sadaqah.js';
+import * as tiktokShare from './tiktok-share.js';
+import * as ayahScroll from './ayah-scroll.js';
+import * as game from './game.js';
+const MODS = [game, ayahScroll, newToIslam, worshipPlus, socialPlus2, muslimTools, knowledgePlus, barakahWealth, engage, nasheeds, study, learnArabic, quests, momentum, lifeplan, reports, marketPro, freelancePro, jobsPro, halalPro, budgetPro, insightsPro, premiumPro, ummahConnect, createPlus, connectors, tahajjud, courses, sadaqah, tiktokShare];
+export const FEATURE_ROUTES = () => MODS.flatMap(m => m.routes || []);
+export const FEATURE_MENU = () => MODS.flatMap(m => m.menu || []);

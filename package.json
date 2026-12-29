@@ -1,0 +1,27 @@
+{
+  "name": "shukr",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Shukr \u2014 Muslim gratitude companion (PWA)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "build:bundle": "bash build.sh",
+    "test": "NODE_ENV=test node --test --test-concurrency=1 tests/*.js tests/*.cjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1171.0",
+    "@electric-sql/pglite": "^0.5.16",
+    "adhan": "^4.4.3",
+    "express": "^4.21.2",
+    "ffmpeg-static": "^5.3.0",
+    "geomagnetism": "^0.2.0",
+    "nodemailer": "^7.0.13",
+    "pg": "^8.13.1",
+    "tz-lookup": "^6.1.25",
+    "web-push": "^3.6.7"
+  }
+}

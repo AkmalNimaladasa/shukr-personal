@@ -1,0 +1,49 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install
+        run: |
+          npm ci
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg python3-pil
+
+      - name: Syntax check
+        run: |
+          for f in server.js lib/*.js lib/*/*.js public/js/*.js public/js/features/*.js public/sw.js; do
+            node --check "$f" || exit 1
+          done
+
+      - name: Build bundle
+        run: bash build.sh
+
+      - name: Tests
+        run: npm test
+        env:
+          NODE_ENV: test
+
+      - name: No secrets committed
+        run: |
+          if git ls-files | grep -E '(^|/)\.env($|\.local|\.prod)'; then echo "env file committed"; exit 1; fi
+          if git grep -nE 'roar_live_[A-Za-z0-9]{16,}|roar_upload_[A-Za-z0-9_-]{20,}|AKIA[0-9A-Z]{16}|BEGIN [A-Z ]*PRIVATE KEY' -- . ':!.github'; then echo "secret found"; exit 1; fi

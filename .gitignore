@@ -1,0 +1,14 @@
+node_modules
+.env.local
+.uploads/
+.env*
+!.env.example
+*.log
+.DS_Store
+__pycache__/
+.data/
+*.tgz
+
+# Stray architecture export artifacts
+shukr-architecture.html
+shukr-architecture.zip

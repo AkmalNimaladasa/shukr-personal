@@ -1,0 +1,56 @@
+{
+  "packageId": "app.shukr",
+  "host": "HOST",
+  "name": "Shukr",
+  "launcherName": "Shukr",
+  "display": "standalone",
+  "orientation": "portrait",
+  "themeColor": "#FFF7F1",
+  "themeColorDark": "#141018",
+  "navigationColor": "#FFF7F1",
+  "navigationColorDark": "#141018",
+  "backgroundColor": "#FFF7F1",
+  "enableNotifications": true,
+  "startUrl": "/?source=pwa&client=play",
+  "iconUrl": "https://HOST/icons/icon-512.png",
+  "maskableIconUrl": "https://HOST/icons/maskable-512.png",
+  "monochromeIconUrl": "https://HOST/icons/badge-96.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "./android.keystore",
+    "alias": "shukr"
+  },
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "shortcuts": [
+    {
+      "name": "Prayer times",
+      "shortName": "Prayer",
+      "url": "/#/prayer",
+      "chosenIconUrl": "https://HOST/icons/icon-192.png"
+    },
+    {
+      "name": "Alim",
+      "shortName": "Alim",
+      "url": "/#/chat/new",
+      "chosenIconUrl": "https://HOST/icons/icon-192.png"
+    }
+  ],
+  "generatorApp": "bubblewrap-cli",
+  "webManifestUrl": "https://HOST/manifest.webmanifest",
+  "fallbackType": "customtabs",
+  "features": {
+    "locationDelegation": {
+      "enabled": true
+    }
+  },
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "fullScopeUrl": "https://HOST/",
+  "minSdkVersion": 21,
+  "targetSdkVersion": 36
+}

@@ -1,0 +1,1941 @@
+[
+[
+6,
+"قَالَ",
+"he said",
+"to say",
+"lemma is verb 'to say'; 'he said' is one inflection"
+],
+[
+10,
+"كَانَ",
+"is",
+"to be",
+"lemma is verb 'to be' (was); 'is' is misleading"
+],
+[
+11,
+"ذَا",
+"(is) the one",
+"this / that",
+"demonstrative 'this', not 'the one'"
+],
+[
+13,
+"مَن",
+"whom",
+"who / whoever",
+"'whom' too narrow; means who/whoever"
+],
+[
+19,
+"ءَامَنَ",
+"believed",
+"to believe",
+"verb should be given as 'to believe'"
+],
+[
+26,
+"يَعْلَمُ",
+"knows",
+"to know",
+"lemma form is 'to know'; 'knows' is inflected"
+],
+[
+27,
+"ءَايَـٰتِ",
+"(the) verses",
+"sign / verse",
+"'verses' is plural; lemma is sign/verse"
+],
+[
+31,
+"جَعَلَ",
+"made",
+"to make",
+"verb should be 'to make/place'"
+],
+[
+37,
+"كَفَرَ",
+"disbelieved",
+"to disbelieve",
+"verb should be 'to disbelieve'"
+],
+[
+40,
+"جَآءَ",
+"came",
+"to come",
+"verb should be 'to come'"
+],
+[
+41,
+"عَمِلَ",
+"does",
+"to do",
+"'does' is inflected; lemma 'to do/work'"
+],
+[
+42,
+"أُوتِىَ",
+"was given",
+"to give",
+"lemma ātā 'to give'; this form is passive 'was given'"
+],
+[
+43,
+"تَرَ",
+"you see",
+"to see",
+"lemma 'to see'; also pronounced tarā"
+],
+[
+45,
+"يَأْتِىَ",
+"comes",
+"to come",
+"lemma 'to come'; 'comes' inflected"
+],
+[
+46,
+"كِتَـٰبٍۢ",
+"a record",
+"book / scripture",
+"'a record' is a minor sense; main is book"
+],
+[
+47,
+"حَقٌّۭ",
+"(is) true",
+"truth / right",
+"noun 'truth'; '(is) true' is contextual"
+],
+[
+51,
+"يَشَآءُ",
+"he wills",
+"to will / wish",
+"lemma 'to will'; 'he wills' is inflected"
+],
+[
+52,
+"أَىُّ",
+"which",
+"which / O (vocative)",
+"glosses mostly vocative 'O'; 'which' only partial"
+],
+[
+57,
+"خَلَقَ",
+"created",
+"to create",
+"verb should be 'to create'"
+],
+[
+58,
+"أُنزِلَ",
+"was revealed",
+"to send down",
+"lemma 'to send down/reveal'; this form passive"
+],
+[
+60,
+"كَذَّبَ",
+"denied",
+"to deny",
+"verb should be 'to deny'; translit needs dhdh"
+],
+[
+62,
+"ٱدْعُ",
+"pray",
+"to call / invoke",
+"lemma 'to call/invoke'; 'pray' too narrow"
+],
+[
+72,
+"غَيْرَ",
+"not",
+"other than / without",
+"'not' misleading; means other than"
+],
+[
+76,
+"يَهْدِى",
+"guide",
+"to guide",
+"verb should be 'to guide'"
+],
+[
+79,
+"يُرِيدُ",
+"he intends",
+"to want / intend",
+"lemma 'to want/intend'; 'he intends' inflected"
+],
+[
+82,
+"ٱتَّبَعَ",
+"follows",
+"to follow",
+"form is past tense: followed"
+],
+[
+85,
+"أَرْسَلَ",
+"sends",
+"to send",
+"form is past tense: he sent"
+],
+[
+93,
+"يَدَىْ",
+"before",
+"hands (of)",
+"literally 'hands'; 'before' only in the idiom bayna yadayhi"
+],
+[
+98,
+"ظَلَمَ",
+"wrongs",
+"to wrong",
+"form is past tense: wronged"
+],
+[
+109,
+"هَلْ",
+"are",
+"do / is / are (question)",
+"interrogative particle, not 'are'"
+],
+[
+122,
+"ذُكِرَ",
+"is mentioned",
+"to be mentioned",
+"past passive: was mentioned"
+],
+[
+127,
+"قُتِلَ",
+"is slain",
+"to be killed",
+"past passive: was killed"
+],
+[
+132,
+"تُرْجَعُ",
+"return",
+"to be returned",
+"passive: you are returned"
+],
+[
+134,
+"تَوَلَّىٰ",
+"turns away",
+"to turn away",
+"form is past tense: turned away"
+],
+[
+136,
+"أَمَرَ",
+"(has been) commanded",
+"to command",
+"active: he commanded, not passive"
+],
+[
+147,
+"فِرْعَوْنَ",
+"(Of) Firaun",
+"Firaun (Pharaoh)",
+"name; '(Of)' wrongly implies genitive"
+],
+[
+157,
+"بَيِّنَـٰتٍۢ",
+"clear",
+"clear proofs",
+"a noun (clear proofs/signs), not just 'clear'"
+],
+[
+165,
+"وَعَدَ",
+"allah has promised",
+"to promise",
+"too specific; base meaning is 'promised'"
+],
+[
+166,
+"إِبْرَٰهِيمَ",
+"Ibrahim",
+"Ibrahim (Abraham)",
+"should include English name Abraham"
+],
+[
+172,
+"أَيْمَـٰنٌۢ",
+"their oaths",
+"oaths / right hands",
+"plural of yamīn; 'their oaths' is one context only, not the general meaning"
+],
+[
+177,
+"يُحِبُّ",
+"love",
+"to love",
+"should be a verb 'to love'"
+],
+[
+204,
+"ضَرَبَ",
+"allah sets forth",
+"to strike / set forth",
+"'allah sets forth' is too narrow; core meaning is to strike"
+],
+[
+229,
+"نَعْقِلُ",
+"reasoned",
+"to use reason",
+"'reasoned' is wrong tense/form; means to understand/use reason"
+],
+[
+239,
+"أَشْكُرَ",
+"i may thank you",
+"to be grateful",
+"'i may thank you' wrongly adds object; means to give thanks"
+],
+[
+246,
+"تَذَرُ",
+"it left",
+"to leave / let be",
+"imperfect 'leave', not past 'it left'"
+],
+[
+248,
+"تُنذِرُ",
+"you can warn",
+"to warn",
+"'can' is invented; simply 'you warn'"
+],
+[
+249,
+"شَهِدَ",
+"witnesses",
+"to bear witness",
+"form is past 'he bore witness'; 'witnesses' reads as a noun"
+],
+[
+272,
+"تَرَكَ",
+"(is) left",
+"to leave",
+"active 'he left', not passive 'is left'"
+],
+[
+284,
+"إِذَا",
+"behold",
+"when / behold",
+"mainly 'when'; 'behold' is only the sudden-event use"
+],
+[
+288,
+"مُّسْلِمُونَ",
+"(are) submissive",
+"Muslims / those who submit",
+"core meaning is 'Muslims'; 'submissive' is secondary"
+],
+[
+291,
+"حِسَابٍۢ",
+"measure",
+"reckoning / account",
+"'measure' is not the usual sense; means account/reckoning"
+],
+[
+296,
+"يَرْضَىٰ",
+"(does) he approve",
+"to be pleased",
+"core sense 'be pleased/satisfied'"
+],
+[
+297,
+"مَّعْرُوفًۭا",
+"(of) kindness",
+"right / kind (act)",
+"means what is right/fair; 'kindness' is too narrow"
+],
+[
+305,
+"ذَنۢبٌۭ",
+"a crime",
+"sin",
+"'crime' not used; Quran.com glosses are 'sin(s)'"
+],
+[
+321,
+"ٱخْتَلَفَ",
+"differed",
+"to differ",
+"current lacks 'to' form; translit 'ikh'talafa' is unclear"
+],
+[
+322,
+"مُّرْسَلٌۭ",
+"(is the) one sent",
+"sent one / messenger",
+"current is a phrase gloss; better 'one sent, messenger'"
+],
+[
+323,
+"مَرْيَمَ",
+"(Of) Maryam",
+"Maryam (Mary)",
+"name should be given as Maryam (Mary), not 'Of Maryam'"
+],
+[
+328,
+"تَقُومُ",
+"will (be) established",
+"to stand",
+"lemma is qāma, 'to stand/arise'; 'will be established' is contextual"
+],
+[
+330,
+"حُرُمٌۭ",
+"(are in) ihram",
+"sacred / forbidden",
+"lemma ḥarām means sacred/unlawful; 'in ihram' is only one context"
+],
+[
+336,
+"زَكَوٰةًۭ",
+"(in) purity",
+"zakah / purification",
+"'in purity' is a minor sense; main meaning is zakah"
+],
+[
+338,
+"كَفَىٰ",
+"sufficient",
+"to suffice",
+"verb: 'to suffice', not adjective 'sufficient'"
+],
+[
+340,
+"تَنْهَىٰ",
+"prevents",
+"to forbid",
+"nahā means to forbid; 'prevents' is loose"
+],
+[
+352,
+"وَلَّىٰ",
+"he turned back",
+"to turn",
+"glosses are 'turn'; 'he turned back' is narrow"
+],
+[
+356,
+"لَبِثَ",
+"and not he delayed",
+"to remain / stay",
+"'and not he delayed' is context-specific; basic meaning to remain"
+],
+[
+357,
+"حُكْمًۭا",
+"wisdom",
+"judgment / wisdom",
+"core sense is judgment/decision; wisdom is secondary"
+],
+[
+358,
+"سَآءَ",
+"evil",
+"to be evil",
+"verb 'to be evil/bad', also 'to distress'"
+],
+[
+370,
+"مَسَـٰجِدَ",
+"(the) masajid of allah",
+"mosque / place of prostration",
+"'masajid of Allah' too specific; means mosques"
+],
+[
+372,
+"يُصْلِحُ",
+"amend",
+"to reform / set right",
+"'amend' vague; to reform/make peace"
+],
+[
+393,
+"يُوسُفَ",
+"Yusuf",
+"Yusuf (Joseph)",
+"name should include English equivalent"
+],
+[
+394,
+"لُوطٍۢ",
+"(Of) Lut",
+"Lut (Lot)",
+"'(Of) Lut' is a case-gloss; give Lut (Lot)"
+],
+[
+410,
+"ءَادَمَ",
+"(Of) Adam",
+"Adam",
+"name is just Adam; '(Of)' is an occurrence-specific gloss"
+],
+[
+414,
+"بَأْسٍۢ",
+"those of great military might",
+"might / violence; punishment",
+"current is a context phrase, not the meaning of baʾs"
+],
+[
+416,
+"لِسَانَ",
+"a truthful mention",
+"tongue / language",
+"'a truthful mention' is a contextual rendering; the word means tongue"
+],
+[
+421,
+"طَعَامُ",
+"(of) feeding",
+"food",
+"basic meaning is food, not '(of) feeding'"
+],
+[
+440,
+"يَلْعَنِ",
+"(is) cursed",
+"to curse",
+"verb is active (curses), not passive '(is) cursed'"
+],
+[
+446,
+"سَمْعًا",
+"(to) hear",
+"hearing",
+"it is a noun (hearing), not the verb '(to) hear'"
+],
+[
+451,
+"دُعَآءًۭ",
+"calls",
+"call / prayer",
+"noun (call, supplication), not the verb 'calls'"
+],
+[
+452,
+"نَصْرُ",
+"will (the) help",
+"help / victory",
+"'will (the) help' is garbled; the word means help"
+],
+[
+455,
+"يَجْمَعُ",
+"will (be) gathered",
+"to gather",
+"verb is active (he gathers), not passive"
+],
+[
+460,
+"أَذَقْنَا",
+"we let the mankind taste",
+"to make taste",
+"too specific; means 'we made (them) taste'"
+],
+[
+471,
+"رُوحُ",
+"the holy spirit",
+"spirit",
+"'the holy spirit' is too specific; word means spirit"
+],
+[
+484,
+"يَسْعَىٰ",
+"running",
+"to strive",
+"core sense is to strive/exert; 'running' is only one context"
+],
+[
+488,
+"تَبْلُوا۟",
+"will be put to trial",
+"to test",
+"active 'to test'; the passive gloss is a poor base meaning"
+],
+[
+490,
+"أَمِنَ",
+"entrusts",
+"to feel secure",
+"basic meaning is feel secure; 'entrusts' is a contextual sense"
+],
+[
+513,
+"يَسْتَعْجِلُ",
+"of it would (wish to) hasten",
+"to seek to hasten",
+"current gloss is garbled; means to seek to hasten"
+],
+[
+521,
+"مَتَّعْنَا",
+"we have bestowed",
+"to grant enjoyment",
+"means grant enjoyment/provision; 'bestowed' is vague"
+],
+[
+523,
+"رُءُوسُ",
+"(is)",
+"heads",
+"'(is)' is wrong; it means heads"
+],
+[
+529,
+"عَادَ",
+"repeated",
+"to return",
+"usual meaning is to return; 'repeated' is secondary"
+],
+[
+531,
+"مَوْلًى",
+"a relation",
+"protector / master",
+"means protector/master, not 'a relation'"
+],
+[
+533,
+"لَّدُنْ",
+"from (he one who)",
+"from / with (near)",
+"current gloss garbled; means from, near, with"
+],
+[
+535,
+"مُّنكَرُونَ",
+"unknown",
+"wrong / evil",
+"usual sense is evil/wrong; 'unknown' only fits this form"
+],
+[
+538,
+"إِنسٌۭ",
+"any man",
+"mankind / men",
+"means mankind (vs jinn), not 'any man'"
+],
+[
+544,
+"فَضَّلَ",
+"(has) bestowed",
+"to prefer / favor",
+"means prefer/favor over others"
+],
+[
+566,
+"تُنۢبِتُ",
+"grows",
+"to cause to grow",
+"form is causative (afʿala); 'grows' loses the 'cause to grow' sense"
+],
+[
+572,
+"يَعْقُوبَ",
+"(Of) Yaqub",
+"Yaqub (Jacob)",
+"name should be given as Yaqub (Jacob); '(Of)' is just one context"
+],
+[
+573,
+"طَيِّبًۭا",
+"(and) good",
+"good / pure",
+"'(and)' is not in the form; the word means good or pure"
+],
+[
+574,
+"ٱلْأَلْبَـٰبِ",
+"(of) understanding",
+"minds / intellects",
+"plural of lubb 'mind'; 'understanding' is only the idiom 'those of understanding'"
+],
+[
+582,
+"سُنَّةَ",
+"(such is our) way",
+"way / practice",
+"too context-specific; the lemma means way or established practice"
+],
+[
+583,
+"يَسِيرُوا۟",
+"they traveled",
+"to travel",
+"form is imperfect/jussive 'they travel', not past"
+],
+[
+587,
+"يُؤْفَكُ",
+"were deluded",
+"to be deluded / turned away",
+"imperfect passive 'is deluded', not past"
+],
+[
+590,
+"وَٱلْمِيزَانَ",
+"and the weight",
+"the balance / scale",
+"mīzān is a balance or scale, not 'weight'"
+],
+[
+592,
+"قَدَّرَ",
+"he plotted",
+"to determine / decree",
+"basic sense is to measure or decree; 'plotted' is one contextual rendering"
+],
+[
+614,
+"أُوذِىَ",
+"he is harmed",
+"to be harmed",
+"form is past passive 'was harmed', not present"
+],
+[
+617,
+"يُؤَخِّرَ",
+"will (be) delayed",
+"to delay / give respite",
+"active verb 'to delay'; 'will be delayed' wrongly passive"
+],
+[
+627,
+"عَدْلٍۢ",
+"just",
+"justice / equivalent",
+"noun meaning justice or compensation; 'just' is an adjective"
+],
+[
+634,
+"مَقَامَ",
+"(the) standing",
+"standing place / station",
+"means a place or station of standing; '(the) standing' is incomplete"
+],
+[
+643,
+"تَعْدِلْ",
+"it offers ransom",
+"to be just / deal justly",
+"'offers ransom' is one contextual use; core meaning is to be just"
+],
+[
+649,
+"صِدْقٍۢ",
+"sound",
+"truth / sincerity",
+"'sound' is only contextual; ṣidq means truthfulness, truth"
+],
+[
+658,
+"نُّسَوِّىَ",
+"we can restore",
+"to fashion / proportion",
+"'restore' is contextual; sawwā means to fashion, proportion"
+],
+[
+669,
+"غُلَـٰمٌۭ",
+"a son",
+"boy / youth",
+"core meaning is boy; 'son' is only contextual"
+],
+[
+672,
+"يَغْشَىٰ",
+"overcoming",
+"to cover / envelop",
+"'overcoming' is a participial gloss; verb means to cover"
+],
+[
+673,
+"جَمْعًۭا",
+"all together",
+"gathering / host",
+"jamʿ is a gathering or host; 'all together' is not its meaning"
+],
+[
+690,
+"تَوَّابًۭا",
+"oft-forgiving",
+"accepter of repentance",
+"tawwāb means oft-returning / accepting repentance, not simply forgiving"
+],
+[
+691,
+"أَدْنَىٰ",
+"(is) inferior",
+"nearer / lower",
+"adnā means nearer/lower/closer; 'inferior' is only contextual"
+],
+[
+714,
+"يُخْزِى",
+"will be disgraced",
+"to disgrace",
+"verb is active (to disgrace), not passive"
+],
+[
+719,
+"وَقَعَ",
+"(became) incumbent",
+"to fall / occur",
+"core meaning is to fall/occur; 'incumbent' is contextual"
+],
+[
+722,
+"قُطِّعَتْ",
+"could be cloven asunder",
+"to cut to pieces",
+"too context-specific; basic sense is cut up"
+],
+[
+730,
+"خَرَّ",
+"he had fallen",
+"to fall down",
+"'had fallen' is an odd tense; means fell down"
+],
+[
+738,
+"كَذَبَ",
+"lies",
+"to lie",
+"'lies' reads as a noun; it is a verb, to lie"
+],
+[
+747,
+"بَغْيًۢا",
+"(out of) jealousy",
+"rebellion / transgression",
+"core sense is rebellion/oppression, not jealousy"
+],
+[
+757,
+"يُعْجِبُ",
+"delighting",
+"to please / impress",
+"'delighting' is participial and misleading; it is a verb"
+],
+[
+758,
+"فَسَادًۭا",
+"spreading corruption",
+"corruption",
+"core meaning is just corruption"
+],
+[
+759,
+"عِزَّةٍۢ",
+"self-glory",
+"honor / might",
+"'self-glory' is too narrow; means honor, might"
+],
+[
+761,
+"سَخِرَ",
+"allah will ridicule",
+"to ridicule / mock",
+"'allah will ridicule' adds a subject and tense"
+],
+[
+762,
+"لَّمَّا",
+"then",
+"when / not yet",
+"'then' is not the usual sense"
+],
+[
+765,
+"قَدَرٍۢ",
+"the decreed (time)",
+"measure / decree",
+"core sense is measure/decree"
+],
+[
+773,
+"ٱلْمَسِيحُ",
+"(Is) The Messiah",
+"the Messiah (Masih)",
+"'(Is)' is not part of the word"
+],
+[
+774,
+"أَوْلَىٰ",
+"woe",
+"nearer / more worthy",
+"'woe' is only one context; main sense is nearer/more worthy"
+],
+[
+776,
+"نَجْوَىٰٓ",
+"(are) in private conversation",
+"secret conversation",
+"noun meaning secret talk, not a phrase"
+],
+[
+779,
+"طَبَعَ",
+"allah has set a seal",
+"to seal / set a seal",
+"subject 'allah' should not be part of the meaning"
+],
+[
+784,
+"عَدْنٍۢ",
+"(Of) Eternity",
+"Eden (Adn)",
+"'Eternity' is misleading; Jannat Adn = gardens of Eden"
+],
+[
+798,
+"خَطِيٓـَٔةً",
+"a fault",
+"sin / fault",
+"mostly rendered 'sin'; 'a fault' is weaker"
+],
+[
+809,
+"خَيْرَٰتٌ",
+"(are) good",
+"good deeds",
+"plural noun 'good deeds', not just 'are good'"
+],
+[
+821,
+"سَعْيًۭا",
+"(in) haste",
+"effort / striving",
+"'in haste' is a minor sense; main meaning is effort"
+],
+[
+822,
+"يَنزِعُ",
+"stripping",
+"to pull out / remove",
+"'stripping' is too narrow; means pull out, remove"
+],
+[
+827,
+"كَىْ",
+"that",
+"so that",
+"purpose particle 'so that', not plain 'that'"
+],
+[
+850,
+"شَكُورٍۢ",
+"and thankful",
+"grateful",
+"stray 'and'; meaning is grateful"
+],
+[
+858,
+"يَسْتَحْىِۦٓ",
+"ashamed",
+"to be shy / let live",
+"also means spare/let live; 'ashamed' is incomplete"
+],
+[
+878,
+"أَذًۭى",
+"an ailment",
+"harm / hurt",
+"general 'hurt, harm'; 'ailment' is only one context"
+],
+[
+879,
+"فَرَضَ",
+"undertakes",
+"to ordain / make obligatory",
+"means ordain/obligate, not 'undertake'"
+],
+[
+882,
+"يُؤَاخِذُ",
+"allah were to seize",
+"to take to task",
+"general meaning is to take to task/hold accountable; 'allah were to seize' is one context"
+],
+[
+885,
+"يُضَـٰعَفُ",
+"and will be doubled",
+"to double / multiply",
+"'and' is not part of the lemma meaning"
+],
+[
+903,
+"نَخُوضُ",
+"conversing",
+"to plunge into (idle talk)",
+"'conversing' is too narrow; khāḍa means to plunge/engage in"
+],
+[
+913,
+"ءَاوَىٰٓ",
+"he took",
+"to give shelter",
+"'he took' misses the meaning of sheltering/taking in"
+],
+[
+916,
+"وَلَدَ",
+"allah has begotten",
+"to beget / give birth",
+"'allah has begotten' is one context; the verb is general"
+],
+[
+920,
+"قَرَارٍۢ",
+"stability",
+"resting place / abode",
+"'stability' is misleading; usually a place of settlement"
+],
+[
+921,
+"ظَلَّ",
+"turns",
+"to remain / become",
+"core sense is to remain or continue; 'turns' is only partial"
+],
+[
+924,
+"يَنطَلِقُ",
+"expresses well",
+"to set out / go forth",
+"'expresses well' is a one-off contextual gloss; the verb means to set out"
+],
+[
+934,
+"لَيْلَةًۭ",
+"nights",
+"night",
+"form is singular; 'nights' is plural"
+],
+[
+948,
+"مَوَٰقِيتُ",
+"(are) indicators of periods",
+"appointed times",
+"'indicators of periods' is a context-specific paraphrase; the word means appointed times"
+],
+[
+952,
+"قَدَمَ",
+"(will be) a respectable position",
+"foot",
+"'respectable position' is an idiom (qadama ṣidq); the word means foot"
+],
+[
+956,
+"ٱلْإِسْلَـٰمِ",
+"The Islam",
+"Islam (submission)",
+"'The Islam' is awkward; use Islam"
+],
+[
+961,
+"تَزْدَادُ",
+"they exceed",
+"to increase",
+"basic sense is increase; 'exceed' is contextual"
+],
+[
+964,
+"هَمَّت",
+"inclined",
+"to intend / resolve",
+"core sense is to resolve or intend, not 'inclined'"
+],
+[
+965,
+"جَنۢبِ",
+"regard (to)",
+"side",
+"means side/flank; 'regard (to)' is an idiom"
+],
+[
+967,
+"كَبُرَ",
+"difficult",
+"to be great / hard",
+"basic sense is great/grave; 'difficult' is too narrow"
+],
+[
+968,
+"مُحْصَنَـٰتٍ",
+"(they should be) chaste",
+"chaste women",
+"noun: chaste (or married) women, not a verbal phrase"
+],
+[
+974,
+"يَقِينًۢا",
+"certainly",
+"certainty",
+"noun 'certainty', not the adverb 'certainly'"
+],
+[
+1005,
+"فُرُوجٍۢ",
+"rifts",
+"private parts; rifts",
+"lemma mostly means chastity/private parts; 'rifts' only in 50:6"
+],
+[
+1009,
+"كَبَـٰٓئِرَ",
+"(the) greater",
+"major sins",
+"plural of kabīra: great/major sins, not 'the greater'"
+],
+[
+1012,
+"ٱثْنَتَيْنِ",
+"twice",
+"two (fem.)",
+"means 'two' (dual feminine), not 'twice'"
+],
+[
+1018,
+"حَضَرَ",
+"approaches",
+"to be present",
+"basic sense is be present/come; 'approaches' too narrow"
+],
+[
+1022,
+"ٱخْتِلَـٰفًۭا",
+"contradiction",
+"difference / alternation",
+"'contradiction' is only one context; core is difference/alternation"
+],
+[
+1034,
+"بَعْلًۭا",
+"baal",
+"husband (also Baal)",
+"lemma mainly means husband; 'baal' only in 37:125"
+],
+[
+1040,
+"بَيْعٌۭ",
+"bargaining",
+"sale / trade",
+"core meaning is sale/trade; 'bargaining' is contextual"
+],
+[
+1041,
+"أُكُلٍ",
+"producing fruit",
+"fruit / produce",
+"noun 'fruit/produce', not a participle phrase"
+],
+[
+1049,
+"حَبْلِ",
+"(his) jugular vein",
+"rope",
+"basic meaning is rope; 'jugular vein' is only a phrase (ḥabl al-warīd)"
+],
+[
+1054,
+"زُبُرًۭا",
+"(into) sects",
+"scriptures / books",
+"core meaning is scriptures; 'sects' is a contextual reading of one verse"
+],
+[
+1057,
+"حَفِظَ",
+"(orders) them to guard",
+"to guard / protect",
+"gloss is a context phrase; the verb means to guard"
+],
+[
+1065,
+"ٱلْجَهْرَ",
+"the public mention",
+"openness / loudness",
+"means openly/aloud; 'public mention' is too specific"
+],
+[
+1066,
+"تَطَّلِعُ",
+"to discover",
+"to look / mount up",
+"root sense is to look over or rise up; 'discover' is too narrow"
+],
+[
+1067,
+"سَوْءَةَ",
+"(the) dead body",
+"shame / nakedness",
+"means shame or private parts; 'dead body' is contextual"
+],
+[
+1097,
+"جَمِيلًۭا",
+"good",
+"beautiful",
+"'beautiful' is the core sense; 'good' is vague"
+],
+[
+1102,
+"شَجَرٌۭ",
+"(grows) vegetation",
+"trees",
+"means tree(s); 'vegetation' is contextual"
+],
+[
+1113,
+"نَقَضَتْ",
+"untwists",
+"to break / undo",
+"general meaning is break/undo; 'untwists' is too narrow"
+],
+[
+1116,
+"مَنًّۭا",
+"(with) reminders of generosity",
+"favor / manna",
+"'reminders of generosity' is a context phrase; means favor or manna"
+],
+[
+1117,
+"بَآءَ",
+"draws",
+"to incur",
+"means to return with/incur (e.g. anger); 'draws' is misleading"
+],
+[
+1127,
+"عَهِدَ",
+"(has) taken promise",
+"to make a covenant",
+"gloss is awkward; the verb means to covenant or enjoin"
+],
+[
+1128,
+"ٱلسُّجُودِ",
+"prostrate",
+"prostration",
+"it is a noun (prostration), not a verb"
+],
+[
+1131,
+"مَّيْتَةًۭ",
+"(born) dead",
+"dead animal / carrion",
+"'(born) dead' is context-specific; the core meaning is dead animal or carrion"
+],
+[
+1133,
+"دَعْوَةَ",
+"(to the) invocation",
+"call / invocation",
+"gloss is tied to one verse; the general meaning is call or invocation"
+],
+[
+1139,
+"سَلَّمَ",
+"saved (you)",
+"to greet / submit",
+"'saved (you)' is a single odd gloss; the usual meaning is to greet or submit"
+],
+[
+1146,
+"رُشْدًۭا",
+"sound judgement",
+"right guidance",
+"core meaning is right guidance or the right path, not 'sound judgement'"
+],
+[
+1155,
+"رَجِيمٌۭ",
+"(are) expelled",
+"accursed / rejected",
+"'expelled' is misleading; it means accursed or stoned-out, as in Shaytan"
+],
+[
+1156,
+"قَصَصًۭا",
+"retracing",
+"story / narrative",
+"'retracing' is only one context; the noun means story"
+],
+[
+1158,
+"تُبَوِّئُ",
+"to post",
+"to settle / assign a place",
+"'to post' is too narrow; the verb means to settle or lodge"
+],
+[
+1166,
+"مَقْتًا",
+"hateful",
+"hatred",
+"it is a noun meaning hatred; 'hateful' is an adjective"
+],
+[
+1167,
+"ٱسْتَمْتَعَ",
+"profited",
+"to enjoy / benefit",
+"core meaning is to enjoy or take benefit; 'profited' is narrow"
+],
+[
+1171,
+"غَضِبَ",
+"wrath",
+"to be angry",
+"it is a verb (be angry); 'wrath' is the noun"
+],
+[
+1175,
+"أَخْذُ",
+"(is) the seizure (of) your lord",
+"seizure / taking",
+"gloss is a verse-specific phrase, not the word's meaning"
+],
+[
+1184,
+"يُقَلِّبُ",
+"twisting",
+"to turn over",
+"the verb means to turn or alternate; 'twisting' is misleading"
+],
+[
+1186,
+"يُسْرِف",
+"he should exceed",
+"to be extravagant",
+"'he should exceed' is vague; the verb means to be extravagant or transgress"
+],
+[
+1191,
+"يَسْتَـْٔخِرُونَ",
+"they remain behind",
+"to delay / lag behind",
+"core meaning is to delay or postpone; 'remain behind' is only one reading"
+],
+[
+1193,
+"ضُحًۭى",
+"(in) daylight",
+"forenoon / morning brightness",
+"'daylight' is vague; it means forenoon or morning brightness"
+],
+[
+1197,
+"وَاقِعٌۢ",
+"(would) fall",
+"bound to occur",
+"'(would) fall' is misleading; it means occurring or bound to happen"
+],
+[
+1201,
+"يُظَـٰهِرُونَ",
+"pronounce zihar",
+"to back / pronounce ẓihār",
+"core meaning is to support; ẓihār is only one usage"
+],
+[
+1205,
+"يَزِيغُ",
+"deviated",
+"to deviate",
+"form is imperfect; 'deviated' is past tense"
+],
+[
+1219,
+"وَعِيدِ",
+"my threat",
+"threat / warning",
+"'my' is context-specific; lemma means threat/warning"
+],
+[
+1228,
+"ظَهِيرًۭا",
+"assistants",
+"helper / supporter",
+"form is singular; 'assistants' is a plural context gloss"
+],
+[
+1233,
+"لُؤْلُؤٌۭ",
+"pearls",
+"pearl",
+"singular form; 'pearls' is plural"
+],
+[
+1235,
+"فَرَّتْ",
+"fleeing",
+"to flee",
+"verb; 'fleeing' reads as a participle"
+],
+[
+1249,
+"نَـٰظِرِينَ",
+"awaiting",
+"observers / onlookers",
+"main sense is those looking, not just awaiting"
+],
+[
+1250,
+"تُثِيرُ",
+"to plough",
+"to stir up / raise",
+"'to plough' is not the basic meaning"
+],
+[
+1263,
+"عُسْرًۭا",
+"(raising) difficulty",
+"hardship",
+"'raising difficulty' is a context fragment"
+],
+[
+1288,
+"ٱللَّهُمَّ",
+"Allah",
+"O Allah",
+"vocative 'O Allah', not just 'Allah'"
+],
+[
+1289,
+"يَحْيَىٰ",
+"(Will Be) Yahya",
+"Yahya (John)",
+"a name; '(Will Be)' is context, not part of the meaning"
+],
+[
+1307,
+"عَزْمِ",
+"the matters",
+"determination / resolve",
+"'the matters' is only the idiom 'matters of determination'; core sense is resolve"
+],
+[
+1310,
+"يُوصِى",
+"he has made",
+"to enjoin / instruct",
+"'he has made' is wrong; means enjoin/instruct/bequeath"
+],
+[
+1318,
+"سَلَمًۭا",
+"(belonging) exclusively",
+"submission / peace",
+"'exclusively' is contextual, not the word's meaning"
+],
+[
+1327,
+"جَهْدَ",
+"strongest",
+"utmost effort",
+"'strongest' comes from 'strongest oaths'; word means utmost effort"
+],
+[
+1357,
+"أَلْوَٰحٍۢ",
+"(ark) made of planks",
+"tablets / planks",
+"'(ark) made of planks' is one context only; basic meaning tablets/planks"
+],
+[
+1367,
+"خُرُوجٍۢ",
+"get out",
+"going out",
+"noun (going forth), not verbal 'get out'"
+],
+[
+1373,
+"سُيِّرَتْ",
+"could be moved",
+"to be set in motion",
+"passive 'were made to move'; 'could be moved' is misleading"
+],
+[
+1394,
+"يُسْكِنِ",
+"he can cause the wind to become still",
+"to make dwell / settle",
+"gloss is a context-specific phrase; core sense is to make settle/still"
+],
+[
+1435,
+"ٱلْغَمَامَ",
+"(with) the clouds",
+"clouds",
+"'with' is not in this form; just 'the clouds'"
+],
+[
+1443,
+"ٱلْقُدُسِ",
+"the holy spirit",
+"holiness (the Holy)",
+"qudus means holiness; 'spirit' comes from the phrase rūḥ al-qudus"
+],
+[
+1448,
+"طَـٰٓئِفٌۭ",
+"an evil thought",
+"a visitation / band",
+"'evil thought' is too specific; it means one who goes around, a visitation"
+],
+[
+1450,
+"يَرْغَبُ",
+"will turn away",
+"to desire / prefer",
+"basic sense is to desire; 'turn away' only appears with ʿan"
+],
+[
+1468,
+"غَيًّا",
+"evil",
+"error / misguidance",
+"'evil' is loose; the core sense is error or misguidance"
+],
+[
+1477,
+"دَأْبِ",
+"(the) plight",
+"habit / way",
+"'plight' is misleading; it means habitual way or custom"
+],
+[
+1478,
+"أَمَدًۢا",
+"(was) a distance",
+"term / span of time",
+"means a span or term of time, not a physical distance"
+],
+[
+1486,
+"أَذِلَّةًۭ",
+"(the) lowest",
+"humble / humiliated",
+"plural of dhalīl, humbled; 'lowest' is misleading"
+],
+[
+1487,
+"عَرْضًا",
+"(on) display",
+"width / display",
+"core meaning is width; 'display' is secondary"
+],
+[
+1489,
+"مُحَمَّدٌ",
+"(Is) Muhammad",
+"Muhammad",
+"it is a name; '(Is)' is not part of the meaning"
+],
+[
+1496,
+"هَنِيٓـًٔۢا",
+"(in) satisfaction",
+"wholesome / with ease",
+"means pleasant and wholesome, not 'satisfaction'"
+],
+[
+1531,
+"تَنقِمُ",
+"you take revenge",
+"to resent",
+"core sense is 'resent/blame', not 'take revenge'"
+],
+[
+1533,
+"عَلَّـٰمُ",
+"(are the) knower",
+"all-knowing one",
+"intensive form: 'all-knower', not just 'knower'"
+],
+[
+1542,
+"طَلْعٌۭ",
+"(are) layers",
+"palm spathe / fruit",
+"means date-palm spathe/emerging fruit, not 'layers'"
+],
+[
+1544,
+"صَـٰحِبَةٌۭ",
+"a companion",
+"wife / consort",
+"in the Quran mainly 'wife'; 'companion' is misleading"
+],
+[
+1545,
+"زُخْرُفَ",
+"(with) decorative",
+"adornment / ornaments",
+"noun 'adornment', not adjective 'decorative'"
+],
+[
+1561,
+"جَسَدًۭا",
+"an image",
+"body",
+"means 'body'; 'image' is only contextual"
+],
+[
+1564,
+"مُعَذِّبِينَ",
+"are to punish",
+"punisher",
+"agent noun 'one who punishes'"
+],
+[
+1572,
+"نُّعْجِزَ",
+"we will cause failure",
+"to escape / frustrate",
+"means 'escape/frustrate', not 'cause failure'"
+],
+[
+1595,
+"عَالِيًۭا",
+"arrogant",
+"high / uppermost",
+"basic sense 'high'; 'arrogant' is only contextual"
+],
+[
+1599,
+"شَقِيًّۭا",
+"unblessed",
+"wretched",
+"standard meaning 'wretched'"
+],
+[
+1602,
+"سَوَّلَتْ",
+"has enticed you",
+"to entice",
+"pronoun 'you' not in form; just 'enticed/suggested'"
+],
+[
+1603,
+"أَكْرِمِى",
+"make comfortable",
+"to honor",
+"imperative 'honor/treat generously'; 'make comfortable' is contextual"
+],
+[
+1614,
+"وَيُلْهِهِمُ",
+"and diverted them",
+"and diverts them",
+"imperfect tense, not past 'diverted'"
+],
+[
+1622,
+"دَٰخِرُونَ",
+"(are) humble",
+"humbled, abased",
+"means abased/humiliated, not virtuously humble"
+],
+[
+1631,
+"مُنتَصِرًا",
+"(he) supported",
+"one who defends himself",
+"'(he) supported' is wrong; means defending/helping oneself"
+],
+[
+1653,
+"بِمُعَذَّبِينَ",
+"will be punished",
+"those punished",
+"passive participle 'punished ones', not future verb"
+],
+[
+1659,
+"فَأَحْبَطَ",
+"so allah made worthless",
+"so he nullified",
+"subject 'allah' is not in the form; 'so he made worthless'"
+],
+[
+1660,
+"زُلْفَىٰٓ",
+"(in) position",
+"nearness",
+"'position' is vague; means nearness/closeness"
+],
+[
+1666,
+"مَمْنُونٍۢ",
+"never ending",
+"cut off, ending",
+"word itself means cut off; 'never ending' comes from ghayru mamnūn"
+],
+[
+1675,
+"رَّاضِيَةٍۢ",
+"pleasant",
+"pleased, content",
+"from riḍā: satisfied/pleased, not 'pleasant'"
+],
+[
+1686,
+"عَشْرَةَ",
+"(and) ten i.e. twelve",
+"ten",
+"basic meaning is 'ten'; 'twelve' arises only in a compound"
+],
+[
+1688,
+"يَسْتَبْدِلْ",
+"he will replace you",
+"to exchange / replace",
+"'you' is not in the form; means 'he replaces'"
+],
+[
+1695,
+"مُّسَلَّمَةٌ",
+"(is to be) paid",
+"sound / unblemished",
+"'paid' is only the 4:92 context; also 'sound' (2:71)"
+],
+[
+1700,
+"يَسْتَفْتِحُونَ",
+"(that), pray for victory",
+"to seek victory",
+"stray '(that)'; means 'they seek victory'"
+],
+[
+1715,
+"كُرْهًۭا",
+"(with) hardship",
+"reluctance / hateful",
+"kurh means dislike/unwillingness, not hardship"
+],
+[
+1723,
+"مَوْلُودٌۭ",
+"(the) father",
+"one born / child",
+"means 'one born'; 'father' only from 'mawlūdun lahu'"
+],
+[
+1740,
+"ءَاخِذٌۢ",
+"has grasp",
+"one who takes",
+"active participle 'taker', not 'has grasp'"
+],
+[
+1742,
+"ضَرْبًۭا",
+"(to) move about",
+"striking / traveling",
+"basic meaning is striking; 'move about' is only an idiom"
+],
+[
+1765,
+"عَنِتُّمْ",
+"distresses you",
+"you suffer difficulty",
+"verb 'you suffered hardship', not 'distresses you'"
+],
+[
+1773,
+"ٱلْمَضَاجِعِ",
+"the bed",
+"beds / sleeping places",
+"plural: beds"
+],
+[
+1778,
+"تُقْسِطُوا۟",
+"you will be able to do justice",
+"to act justly",
+"means 'act justly', not 'be able to'"
+],
+[
+1780,
+"مَثْنَىٰ",
+"two",
+"two by two",
+"distributive 'in pairs', not just 'two'"
+],
+[
+1786,
+"طَوْلًا",
+"afford",
+"means / wealth",
+"noun 'means, abundance', not verb 'afford'"
+],
+[
+1817,
+"نُصُبٍۢ",
+"a goal",
+"stone altar / idol-stone",
+"main sense is stone altars; 'goal' only in 70:43"
+],
+[
+1861,
+"مَّدْحُورًۭا",
+"and expelled",
+"expelled / rejected",
+"'and' is not part of the word"
+],
+[
+1863,
+"ٱدَّٰرَكَ",
+"is arrested",
+"to overtake / reach fully",
+"'is arrested' misleading; means overtake/reach"
+],
+[
+1880,
+"مَعْذِرَةً",
+"to be absolved",
+"excuse",
+"noun 'excuse', not a verbal phrase"
+],
+[
+1884,
+"مُرْسَىٰهَا",
+"its appointed time",
+"its anchorage / arrival",
+"literally anchorage/arrival, not 'appointed time'"
+],
+[
+1889,
+"يَحُولُ",
+"comes",
+"to come between",
+"'comes' too vague; means intervenes/comes between"
+],
+[
+1902,
+"رَٰغِبُونَ",
+"turn our hopes",
+"desirous / turning eagerly",
+"'turn our hopes' is awkward; root means to desire"
+],
+[
+1922,
+"فَأَوْجَسَ",
+"so sensed",
+"to feel (fear)",
+"means felt apprehension, not just 'sensed'"
+],
+[
+1923,
+"ذَرْعًۭا",
+"(and) uneasy",
+"arm's length; capacity",
+"'uneasy' only fits the idiom 'his capacity was straitened'"
+],
+[
+1927,
+"رَهْطٍۢ",
+"family heads",
+"clan / family",
+"means a small clan of kinsmen, not 'family heads'"
+],
+[
+1933,
+"وَٰرِدُونَ",
+"will come",
+"one who comes (to water)",
+"noun 'comer / water-drawer', not a future verb"
+],
+[
+1938,
+"أَضْغَـٰثُ",
+"confused",
+"bundles (muddled dreams)",
+"ḍighth is a bundle or handful; 'confused' only describes the dreams"
+],
+[
+1939,
+"مُنكِرُونَ",
+"knew him not",
+"denier / not recognizing",
+"lemma means one who denies or fails to recognize"
+],
+[
+1949,
+"رَّوْحِ",
+"(the) mercy of allah",
+"relief / mercy",
+"rawḥ is relief or comfort; 'of Allah' comes from the phrase"
+],
+[
+1956,
+"يَمْحُوا۟",
+"(is) eliminated",
+"to erase / blot out",
+"active verb 'erase', not 'is eliminated'"
+],
+[
+1959,
+"لِتَزُولَ",
+"that should be moved",
+"to cease / move away",
+"lemma zāla means to cease or pass away"
+],
+[
+1964,
+"سَمُومٍۢ",
+"scorching fire",
+"scorching wind",
+"samūm is a scorching wind, not fire"
+],
+[
+1985,
+"لِلْأَذْقَانِ",
+"on their faces",
+"chins",
+"adhqān means chins, not 'faces'"
+],
+[
+1995,
+"هَيِّنٌۭ",
+"(is) easy for me",
+"easy",
+"'for me' is not part of the word"
+]
+]
